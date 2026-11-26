@@ -54,7 +54,7 @@
 
 | Proyecto | Descripción | Tecnologías | Enlace |
 | :--- | :--- | :--- | :--- |
-| **🌿 Cuentas Regresivas** | Cuentas atrás para eventos de todo tipo y cada una es totalmente personalizada para el evento/empresa. | `HTML` `CSS` `JS` | [Ver repo]([https://github.com/tu-usuario/repo-1](https://github.com/paularodalv/EventosCuentasRegresivas)) |
+| **🌿 Cuentas Regresivas** | Cuentas atrás para eventos de todo tipo y cada una es totalmente personalizada para el evento/empresa. | `HTML` `CSS` `JS` | [Ver repo](https://github.com/paularodalv/EventosCuentasRegresivas) |
 | **💻 [Nombre Proyecto 2]** | Aplicación con gestión de usuarios y base de datos relacional. | `Java` `MySQL` | [Ver repo](https://github.com/tu-usuario/repo-2) |
 | **✨ [Nombre Proyecto 3]** | Proyecto personal o práctica de diseño web responsive y usabilidad. | `PHP` `MySQL` | [Ver repo](https://github.com/tu-usuario/repo-3) |
 
